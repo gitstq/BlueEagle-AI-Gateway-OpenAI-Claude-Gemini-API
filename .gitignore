@@ -1,0 +1,9 @@
+# BlueEagle AI Gateway
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
